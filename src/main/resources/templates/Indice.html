@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resultados ShellSort</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1 th:text="${Saludo}">Aquí va el saludo</h1>
+
+    <hr>
+
+    <h3>Lista de Números:</h3>
+    <ul>
+        <li th:each="n : ${misNumeros}" th:text="${n}">0</li>
+    </ul>
+</body>
+</html>
